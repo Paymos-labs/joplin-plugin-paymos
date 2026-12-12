@@ -1,0 +1,48 @@
+{
+  "name": "joplin-plugin-paymos",
+  "version": "1.0.0",
+  "description": "Create Paymos crypto payment invoices (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks), insert hosted checkout links into Markdown notes, refresh invoice statuses, and verify webhooks offline.",
+  "license": "MIT",
+  "author": "Paymos Labs <alex@paymos.io>",
+  "homepage": "https://paymos.io/docs/overview",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Paymos-labs/joplin-plugin-paymos.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Paymos-labs/joplin-plugin-paymos/issues"
+  },
+  "keywords": [
+    "joplin-plugin",
+    "paymos",
+    "crypto-payments",
+    "invoices",
+    "stablecoins"
+  ],
+  "type": "module",
+  "files": [
+    "publish",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build && npm run typecheck && npm test"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
